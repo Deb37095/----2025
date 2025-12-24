@@ -1,0 +1,55 @@
+*{
+    transform:translateY(-2px);
+    }
+    
+    
+    /* ===== HERO БЛОК ===== */
+    .hero{
+    padding:80px 20px;
+    text-align:center;
+    background:url('https://i.imgur.com/tD6R2sD.jpeg');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-shadow:0 2px 6px rgba(0,0,0,0.5);
+    }
+    .hero h1{
+    font-size:48px;
+    margin-bottom:12px;
+    }
+    .hero p{
+    font-size:20px;
+    }
+    
+    
+    /* ===== КОНТЕНТ ===== */
+    main{
+    padding:40px 20px;
+    max-width:900px;
+    margin:auto;
+    }
+    .page{
+    display:none;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 3px 12px rgba(0,0,0,0.1);
+    margin-bottom:24px;
+    }
+    .page.active{
+    display:block;
+    }
+    .page h2{
+    color:#003399;
+    margin-bottom:10px;
+    }
+    
+    
+    /* ===== ФУТЕР ===== */
+    .footer{
+    text-align:center;
+    padding:20px;
+    background:#003399;
+    color:white;
+    margin-top:40px;
+    }
